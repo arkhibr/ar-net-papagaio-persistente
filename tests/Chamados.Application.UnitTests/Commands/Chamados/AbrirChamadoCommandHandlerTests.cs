@@ -8,14 +8,14 @@ namespace Chamados.Application.UnitTests.Commands.Chamados;
 /// plano-de-arquitetura.md (secao 2/3/5) e especificacao-clarificada.md, não da
 /// implementação (que ainda não existe — handler é stub lançando NotImplementedException).
 ///
-/// Comportamento esperado: consulta Catalogo.Contracts.ResolverEquipeESlaQuery para resolver
+/// Comportamento esperado: consulta Application.Queries.Catalogo.ResolverEquipeESlaQuery para resolver
 /// EquipeId/HorasDeSla por categoria+prioridade, congela o snapshot chamando Chamado.Abrir(...)
 /// com o DateTimeOffset resolvido do TimeProvider, e persiste via IChamadoRepository.
 ///
 /// Correção registrada em especificacao-clarificada.md ("Quem define prioridade"): o
 /// solicitante escolhe a prioridade explicitamente na abertura — AbrirChamadoCommand carrega
 /// um campo Prioridade (Chamados.Domain.PrioridadeChamado) e o handler repassa essa escolha
-/// para ResolverEquipeESlaQuery (traduzida para Catalogo.Contracts.PrioridadeServico), nunca
+/// para ResolverEquipeESlaQuery (traduzida para Domain.Enums.PrioridadeServico), nunca
 /// um valor fixo (Media) hardcoded no handler.
 /// </summary>
 public class AbrirChamadoCommandHandlerTests

@@ -11,7 +11,7 @@ namespace Chamados.Application.UnitTests.Behaviors;
 ///
 /// 1. Sem nenhum IValidator&lt;TMessage&gt; registrado, passa direto para next() sem custo.
 /// 2. Com validators, agrega TODAS as falhas de uma vez (nunca para na primeira) antes de
-///    lançar SharedKernel.ValidationException.
+///    lançar Application.Exceptions.ValidationException.
 /// 3. Entrada válida chama o handler normalmente.
 /// </summary>
 public class ValidationBehaviorTests

@@ -3,7 +3,7 @@ using Mediator;
 namespace Chamados.Application.Queries.Catalogo;
 
 /// <summary>
-/// Implementação real da Query pública Catalogo.Contracts.EhMembroDaEquipeQuery. Consultada
+/// Implementação real da Query pública Application.Queries.Catalogo.EhMembroDaEquipeQuery. Consultada
 /// pela implementação de Chamados.Infrastructure.ChamadoAuthorizationContext. Checagem determinística
 /// de vínculo — sempre Result.Success (verdadeiro ou falso), nunca Failure: "não é membro"
 /// não é falha de negócio, é a resposta esperada da consulta.

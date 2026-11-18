@@ -8,8 +8,8 @@ namespace Chamados.Domain.UnitTests.Chamados;
 /// ver plano-de-arquitetura.md secao 2 e arquitetura/13-estrategia-de-testes.md
 /// ("Testabilidade de tempo").
 ///
-/// horasDeSla é um snapshot resolvido pela Application via Catalogo.Contracts
-/// (ResolverEquipeESlaQueryHandler, testado em Catalogo.Application.UnitTests) —
+/// horasDeSla é um snapshot resolvido pela Application via Chamados.Application.Queries.Catalogo
+/// (ResolverEquipeESlaQueryHandler, testado em Application.UnitTests/Queries/Catalogo) —
 /// o Domain não mapeia prioridade -> horas, só aplica o valor recebido.
 /// </summary>
 public class ChamadoAbrirTests

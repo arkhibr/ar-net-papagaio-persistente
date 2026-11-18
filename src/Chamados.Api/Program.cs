@@ -21,7 +21,7 @@ builder.Services
     .AddInfrastructure(builder.Configuration);
 
 // ICurrentUser: implementação real lendo HttpContext.User, registrada aqui (composição raiz),
-// nunca em SharedKernel/módulo (arquitetura/11-autenticacao-e-sessao.md, "Domain nunca depende
+// nunca em Application/Domain (arquitetura/11-autenticacao-e-sessao.md, "Domain nunca depende
 // disto; só Application/Api").
 builder.Services.AddHttpContextAccessor();
 builder.Services.AddScoped<ICurrentUser, Chamados.Api.Infrastructure.HttpContextCurrentUser>();

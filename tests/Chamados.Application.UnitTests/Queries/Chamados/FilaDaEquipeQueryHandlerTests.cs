@@ -7,7 +7,7 @@ namespace Chamados.Application.UnitTests.Queries.Chamados;
 /// FilaDaEquipeQueryHandler: filtro por linha (arquitetura/14) — a equipe é a do próprio ator,
 /// resolvida via IEquipeDoUsuarioResolver, nunca vinda do cliente. A checagem de papel
 /// Técnico/Supervisor é [Authorize(Roles=...)] na Api (leitura A, arquitetura/12), coberta em
-/// Api.IntegrationTests. Ator sem equipe vinculada devolve Result.Failure.
+/// Chamados.Api.IntegrationTests. Ator sem equipe vinculada devolve Result.Failure.
 /// </summary>
 public class FilaDaEquipeQueryHandlerTests
 {

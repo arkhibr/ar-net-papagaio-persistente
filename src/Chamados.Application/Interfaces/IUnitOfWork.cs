@@ -3,7 +3,7 @@ namespace Chamados.Application.Interfaces;
 /// <summary>
 /// Único ponto da solução que chama SaveChanges e nomeia DbUpdateConcurrencyException
 /// (arquitetura/25-transacao-e-unit-of-work.md). Um por módulo, registrado keyed pela chave do
-/// módulo (ver SharedKernel.Modules).
+/// módulo (ver Routing.IModuleService).
 /// </summary>
 public interface IUnitOfWork
 {

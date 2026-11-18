@@ -1,4 +1,3 @@
-
 namespace Chamados.Domain.Entities.Chamados;
 
 /// <summary>
@@ -48,7 +47,7 @@ public sealed class Chamado : AggregateRoot
 
     /// <summary>
     /// Abre um novo chamado. categoriaId/equipeId/prioridade/horasDeSla chegam como snapshot
-    /// resolvido pela Application via Catalogo.Contracts (o agregado nunca consulta outro
+    /// resolvido pela Application via Chamados.Application.Queries.Catalogo (o agregado nunca consulta outro
     /// módulo nem recalcula o SLA por conta própria — Catalogo é o dono do dado).
     /// agora é o DateTimeOffset já resolvido pela Application a partir do TimeProvider.
     /// O prazo de SLA é "agora" somado a horasDeSla (horas corridas).
@@ -103,7 +102,7 @@ public sealed class Chamado : AggregateRoot
     /// <summary>
     /// Reclassifica a prioridade e recomputa o prazo de SLA a partir da abertura original
     /// (AbertoEm). horasDeSla é o snapshot do SLA da nova prioridade, resolvido pela
-    /// Application via Catalogo.Contracts (o agregado nunca sabe mapear prioridade -> horas;
+    /// Application via Chamados.Application.Queries.Catalogo (o agregado nunca sabe mapear prioridade -> horas;
     /// só aplica o valor recebido). Válido em Aberto ou EmAtendimento.
     /// </summary>
     public void Reclassificar(PrioridadeChamado novaPrioridade, int horasDeSla)

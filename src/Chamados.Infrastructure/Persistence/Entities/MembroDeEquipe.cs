@@ -3,7 +3,7 @@ namespace Chamados.Infrastructure.Persistence.Entities;
 /// <summary>
 /// Registro do vínculo técnico-equipe (dado plano de referência, sem invariante de negócio
 /// própria — ver Application/IMembroDeEquipeRepository.cs). Modelado só na Infrastructure,
-/// não em Catalogo.Domain: não é um agregado, é uma linha de tabela de associação que o EF
+/// não em Domain.Entities.Catalogo: não é um agregado, é uma linha de tabela de associação que o EF
 /// Core mapeia diretamente, sem passar por regra de domínio nenhuma (Catalogo permanece
 /// majoritariamente anêmico, plano-de-arquitetura.md secao 2).
 ///

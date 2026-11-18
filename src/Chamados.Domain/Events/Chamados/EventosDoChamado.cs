@@ -1,4 +1,3 @@
-
 namespace Chamados.Domain.Events.Chamados;
 
 /// <summary>

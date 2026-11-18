@@ -4,7 +4,7 @@ namespace Chamados.Application.Commands.Chamados;
 
 /// <summary>
 /// Abre um chamado. SolicitanteId vem sempre de ICurrentUser na Api, nunca do corpo, e
-/// IsAuthorizedAsync recusa qualquer outro valor, para qualquer chamador de Contracts (mesma
+/// IsAuthorizedAsync recusa qualquer outro valor, para qualquer chamador de Commands/Queries da Application (mesma
 /// regra de AtribuirChamadoCommand, A1 de achados.md): ninguém abre chamado em nome de outra
 /// pessoa. O ator de sistema também não abre chamado. A abertura é auditada pelo evento de
 /// domínio ChamadoAberto (arquitetura/21).

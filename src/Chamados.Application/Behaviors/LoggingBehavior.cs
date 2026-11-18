@@ -10,7 +10,7 @@ namespace Chamados.Application.Behaviors;
 /// vem primeiro: nenhum outro behavior decide se este roda ou não.
 ///
 /// Não loga o payload da mensagem inteira (pode carregar dado sensível de qualquer módulo,
-/// e este tipo é SharedKernel — nunca pode conhecer campo de negócio específico como
+/// e este tipo é da Application (comum aos contextos) — nunca pode conhecer campo de negócio específico como
 /// "ChamadoId"). Loga só o nome do tipo da mensagem e a duração; log de exceção (e rethrow,
 /// nunca mascarada) é aceitável aqui porque não substitui o GlobalExceptionHandler, só
 /// registra que algo propagou por este ponto do pipeline.

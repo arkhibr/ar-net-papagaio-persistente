@@ -65,7 +65,7 @@ internal sealed class ChamadoConfiguration : IEntityTypeConfiguration<Chamado>
         builder.Property(c => c.DataEscalonamento);
 
         // Shadow property: concorrência otimista (plano-de-arquitetura.md secao 5, "Concorrência
-        // otimista"; SharedKernel/ConcurrencyException.cs). Nunca exposta como propriedade em
+        // otimista"; Application/Exceptions/ConcurrencyException.cs). Nunca exposta como propriedade em
         // Chamados.Domain.Chamado.
         //
         // IsRowVersion() foi tentado primeiro (API mais direta e portável para SQL Server,

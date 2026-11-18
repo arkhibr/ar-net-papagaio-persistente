@@ -18,7 +18,7 @@ public static class PapeisDoCatalogo
 
 /// <summary>
 /// Marca um Command ou Query da administração do Catálogo: só o papel administrador passa, para
-/// qualquer chamador de Contracts (não só pela Api, que também confere com [Authorize(Roles)]).
+/// qualquer chamador de Commands/Queries da Application (não só pela Api, que também confere com [Authorize(Roles)]).
 /// Mesmo princípio de A1 de achados.md: a regra fica na mensagem, não só na borda HTTP.
 /// </summary>
 public interface IRequerAdministradorDoCatalogo : IRequiresAuthorization<ICatalogoAuthorizationContext>

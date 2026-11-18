@@ -9,9 +9,9 @@ namespace Chamados.Domain.UnitTests.Chamados;
 /// reclassificação no prazo"). Válido em Aberto ou EmAtendimento
 /// (plano-de-arquitetura.md, secao 2).
 ///
-/// horasDeSla é resolvido pela Application via Catalogo.Contracts (o Domain não
+/// horasDeSla é resolvido pela Application via Chamados.Application.Queries.Catalogo (o Domain não
 /// mapeia prioridade -> horas; só aplica o valor recebido) — o mapeamento em si
-/// é testado em Catalogo.Application.UnitTests/Queries/ResolverEquipeESlaQueryHandlerTests.
+/// é testado em Application.UnitTests/Queries/Catalogo/ResolverEquipeESlaQueryHandlerTests.
 /// </summary>
 public class ChamadoReclassificarTests
 {

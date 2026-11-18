@@ -4,7 +4,7 @@ namespace Chamados.Infrastructure.Services;
 
 /// <summary>
 /// Implementação real de IEquipeDoUsuarioResolver (Chamados.Application), despachando
-/// ResolverEquipeDoTecnicoQuery via ISender contra Catalogo.Contracts — mesmo mecanismo
+/// ResolverEquipeDoTecnicoQuery via ISender contra Chamados.Application.Queries.Catalogo — mesmo mecanismo
 /// sancionado de leitura cross-módulo de ChamadoAuthorizationContext (arquitetura/04). Consultada
 /// por FilaDaEquipeQueryHandler para resolver a equipe do técnico/supervisor autenticado.
 /// </summary>

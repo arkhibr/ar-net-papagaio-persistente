@@ -4,7 +4,7 @@ namespace Chamados.Application.UnitTests.Commands.Catalogo;
 
 /// <summary>
 /// Item 8 das melhorias: a administração do Catálogo confere o papel na própria mensagem, para
-/// qualquer chamador de Contracts, e não só no [Authorize(Roles)] da Api.
+/// qualquer chamador de Commands/Queries da Application, e não só no [Authorize(Roles)] da Api.
 /// </summary>
 public class AutorizacaoDaAdministracaoTests
 {

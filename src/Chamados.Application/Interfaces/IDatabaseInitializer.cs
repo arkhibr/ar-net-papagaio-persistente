@@ -2,7 +2,7 @@ namespace Chamados.Application.Interfaces;
 
 /// <summary>
 /// Porta estreita para a composição raiz (Api/Worker) inicializar o schema do banco de um
-/// módulo sem conhecer o DbContext concreto (que é internal ao módulo, arquitetura/01). Cada
+/// módulo sem conhecer o DbContext concreto (que é internal à Infrastructure, arquitetura/01). Cada
 /// módulo registra a própria implementação, do mesmo jeito que já faz para IUnitOfWork/health
 /// check — a Api só resolve IEnumerable&lt;IDatabaseInitializer&gt; e chama, sem saber quantos
 /// módulos existem nem como cada um persiste.

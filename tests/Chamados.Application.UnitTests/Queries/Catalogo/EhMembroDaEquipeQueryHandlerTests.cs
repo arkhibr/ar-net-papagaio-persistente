@@ -5,7 +5,7 @@ namespace Chamados.Application.UnitTests.Queries.Catalogo;
 
 /// <summary>
 /// EhMembroDaEquipeQueryHandler: implementação real da Query pública consumida pela
-/// implementação de Chamados.Contracts.IChamadosAuthorizationContext (Infrastructure de
+/// implementação de Application.Interfaces.Chamados.IChamadosAuthorizationContext (Infrastructure de
 /// Chamados), via ISender (arquitetura/04).
 /// Checagem determinística de vínculo: sempre Result.Success (true ou false).
 /// </summary>

@@ -1,4 +1,3 @@
-
 namespace Chamados.Domain.Entities.Catalogo;
 
 /// <summary>

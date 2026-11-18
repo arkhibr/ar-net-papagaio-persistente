@@ -1,7 +1,7 @@
 
 namespace Chamados.Infrastructure.Persistence;
 
-/// <summary>Implementação de IDatabaseInitializer (SharedKernel) para o schema de Chamados.</summary>
+/// <summary>Implementação de IDatabaseInitializer (Application.Interfaces) para o schema de Chamados.</summary>
 internal sealed class ChamadosDatabaseInitializer : IDatabaseInitializer
 {
     private readonly ChamadosDbContext _dbContext;

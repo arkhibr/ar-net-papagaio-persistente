@@ -13,7 +13,7 @@ using Chamados.Application.Interfaces;
 namespace Chamados.Api.IntegrationTests;
 
 /// <summary>
-/// Itens 7 e 8 das melhorias: um chamador de Contracts que não passa pelo HTTP (outro módulo, um
+/// Itens 7 e 8 das melhorias: um chamador de Commands/Queries da Application que não passa pelo HTTP (outro módulo, um
 /// job) também é barrado pelo AuthorizationBehavior, com o container real. Sem HttpContext, o
 /// ICurrentUser é anônimo.
 /// </summary>

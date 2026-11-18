@@ -3,10 +3,10 @@ using Mediator;
 namespace Chamados.Application.Commands.Chamados;
 
 /// <summary>
-/// Consulta Catalogo.Contracts (ISender) para resolver EquipeId/HorasDeSla por
+/// Consulta Chamados.Application.Queries.Catalogo (ISender) para resolver EquipeId/HorasDeSla por
 /// categoria+prioridade e congela o snapshot em Chamado.Abrir(...) (plano-de-arquitetura.md
 /// secao 2/3). A prioridade usada na consulta é a escolhida pelo solicitante no Command
-/// (request.Prioridade), traduzida para Catalogo.Contracts.PrioridadeServico — nunca um valor
+/// (request.Prioridade), traduzida para Domain.Enums.PrioridadeServico — nunca um valor
 /// fixo hardcoded (correção registrada em especificacao-clarificada.md, "Quem define prioridade").
 /// internal: descoberto por DI dentro do próprio assembly, nunca instanciado de fora (arquitetura/01).
 /// </summary>

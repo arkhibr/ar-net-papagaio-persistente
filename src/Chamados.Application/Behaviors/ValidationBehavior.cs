@@ -13,7 +13,7 @@ namespace Chamados.Application.Behaviors;
 /// Validação sintática (arquitetura/16-validacao-sintatica-vs-invariante.md): depende só do
 /// valor de cada campo isolado. Roda TODOS os validators e agrega TODAS as falhas de uma vez
 /// (nunca para no primeiro validator nem na primeira regra) antes de lançar
-/// SharedKernel.ValidationException — nunca deixa a checagem parar cedo, porque o corpo RFC
+/// Application.Exceptions.ValidationException — nunca deixa a checagem parar cedo, porque o corpo RFC
 /// 9457 do lado Api espera um `errors[]` completo (arquitetura/06).
 /// </summary>
 public sealed class ValidationBehavior<TMessage, TResponse> : IPipelineBehavior<TMessage, TResponse>
@@ -52,7 +52,7 @@ public sealed class ValidationBehavior<TMessage, TResponse> : IPipelineBehavior<
 
             // Qualificado explicitamente: FluentValidation também declara um ValidationException
             // (using FluentValidation acima), e este behavior precisa lançar sempre o tipo do
-            // SharedKernel (que carrega a lista agregada de ValidationError, não o tipo da lib).
+            // Application.Exceptions.ValidationException (que carrega a lista agregada de ValidationError, não o tipo da lib).
             throw new Chamados.Application.Exceptions.ValidationException(erros);
         }
 

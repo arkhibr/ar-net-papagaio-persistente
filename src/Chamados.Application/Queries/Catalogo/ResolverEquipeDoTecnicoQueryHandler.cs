@@ -3,7 +3,7 @@ using Mediator;
 namespace Chamados.Application.Queries.Catalogo;
 
 /// <summary>
-/// Implementação real da Query pública Catalogo.Contracts.ResolverEquipeDoTecnicoQuery.
+/// Implementação real da Query pública Application.Queries.Catalogo.ResolverEquipeDoTecnicoQuery.
 /// Consultada pela implementação de Chamados.Application.IEquipeDoUsuarioResolver
 /// (Infrastructure), usada por FilaDaEquipeQueryHandler para resolver a equipe do
 /// técnico/supervisor autenticado (filtro por linha, nunca EquipeId vinda do cliente).

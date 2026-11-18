@@ -5,8 +5,8 @@ using Chamados.Application.Interfaces;
 namespace Chamados.Api.Infrastructure;
 
 /// <summary>
-/// Implementação real de ICurrentUser (SharedKernel) lendo de HttpContext.User (claims).
-/// Registrada aqui, na Api (composição raiz), e não em SharedKernel nem em módulo algum,
+/// Implementação real de ICurrentUser (Application.Interfaces) lendo de HttpContext.User (claims).
+/// Registrada aqui, na Api (composição raiz), e não em Application nem em contexto algum,
 /// porque só a composição raiz conhece HttpContext (arquitetura/11: "Domain nunca depende
 /// disto; só Application/Api").
 ///

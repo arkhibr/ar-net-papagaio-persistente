@@ -5,7 +5,7 @@ namespace Chamados.Application.Commands.Catalogo;
 // Administração do Catálogo: categorias, SLAs, equipes e membros. Autorização por papel
 // (Supervisor) em dois pontos: [Authorize(Roles)] na Api (leitura A, arquitetura/12) e
 // IRequerAdministradorDoCatalogo na própria mensagem, que vale para qualquer chamador de
-// Contracts. Sem Idempotency-Key:
+// Commands/Queries. Sem Idempotency-Key:
 // nenhuma destas ações tem efeito externo ou crítico (critério de arquitetura/09); as ações
 // sobre um recurso existente são idempotentes por natureza, e reenviar uma criação só gera um
 // registro a mais, que o supervisor inativa. Cada mudança é uma ação nomeada, nunca um PUT

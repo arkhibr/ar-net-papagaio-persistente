@@ -7,7 +7,7 @@ namespace Chamados.Infrastructure.Persistence;
 /// DbContext do módulo Chamados. Só mapeia entidades do próprio módulo (Chamado, e a tabela
 /// técnica de idempotência ChamadosIdempotencyRecord) — nunca um DbSet/IEntityTypeConfiguration
 /// de outro módulo (Catalogo), regra sem exceção de arquitetura/04-comunicacao-entre-modulos.md
-/// e arquitetura/01. internal: Chamados permanece 2 projetos, Infrastructure fundida no mesmo
+/// e arquitetura/01. internal: Chamados e Catalogo compartilham o mesmo
 /// assembly (arquitetura/01).
 ///
 /// Tabelas técnicas do módulo: ChamadosIdempotencyRecords e ChamadosRegistrosAuditoria

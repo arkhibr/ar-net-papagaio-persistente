@@ -7,7 +7,7 @@ namespace Chamados.Application.Queries.Catalogo;
 /// qualquer autenticado (leitura A, [Authorize] genérico na Api). IncluirInativas é para a
 /// administração do Catálogo: IsAuthorizedAsync só aceita a flag para o papel administrador,
 /// antes do cache (a ordem do pipeline põe Authorization antes de Caching). Cacheável; os Commands de
-/// administração invalidam as duas entradas (ICacheInvalidator). Tipo público em Contracts: tem
+/// administração invalidam as duas entradas (ICacheInvalidator). Tipo público em Application.Queries.Catalogo: tem
 /// rota HTTP (arquitetura/01-estrutura-de-projetos-monolito-modular.md).
 /// </summary>
 public sealed record CategoriasDeServicoQuery(bool IncluirInativas = false)

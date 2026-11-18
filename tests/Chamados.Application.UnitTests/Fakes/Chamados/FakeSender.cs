@@ -3,7 +3,7 @@ using Mediator;
 namespace Chamados.Application.UnitTests.Fakes.Chamados;
 
 /// <summary>
-/// Fake de ISender usado só para a consulta cross-módulo a Catalogo.Contracts
+/// Fake de ISender usado só para a consulta cross-módulo a Chamados.Application.Queries.Catalogo
 /// (ResolverEquipeESlaQuery), nunca o módulo Catalogo real (13-estrategia-de-testes.md:
 /// "Fakes/mocks das interfaces do módulo"). Implementa a interface ISender completa do
 /// pacote Mediator; os overloads de streaming/ICommand/IQuery genéricos não são usados por

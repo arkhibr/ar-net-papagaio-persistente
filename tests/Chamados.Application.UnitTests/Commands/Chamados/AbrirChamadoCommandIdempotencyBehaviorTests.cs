@@ -7,7 +7,7 @@ namespace Chamados.Application.UnitTests.Commands.Chamados;
 
 /// <summary>
 /// IdempotencyBehavior + UnitOfWorkBehavior encadeados na frente de um Command real do módulo
-/// (AbrirChamadoCommand), não a mensagem sintética de SharedKernel.UnitTests
+/// (AbrirChamadoCommand), não a mensagem sintética de Application.UnitTests/Behaviors
 /// (13-estrategia-de-testes.md; arquitetura/06 e arquitetura/25). Cobre:
 ///   - reenvio com a mesma Idempotency-Key após sucesso não reexecuta o handler;
 ///   - Result.Failure (falha de negócio determinística) fica gravada e é devolvida no reenvio;

@@ -1,7 +1,7 @@
 
 namespace Chamados.Infrastructure.Persistence;
 
-/// <summary>Implementação de IDatabaseInitializer (SharedKernel) para o schema de Catalogo.</summary>
+/// <summary>Implementação de IDatabaseInitializer (Application.Interfaces) para o schema de Catalogo.</summary>
 internal sealed class CatalogoDatabaseInitializer : IDatabaseInitializer
 {
     private readonly CatalogoDbContext _dbContext;

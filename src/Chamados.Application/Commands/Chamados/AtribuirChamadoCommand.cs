@@ -5,7 +5,7 @@ namespace Chamados.Application.Commands.Chamados;
 /// <summary>
 /// Autoatribuição: o técnico autenticado pega um chamado da fila da própria equipe.
 /// TecnicoId precisa ser o próprio usuário autenticado (a Api monta a partir de ICurrentUser, e
-/// IsAuthorizedAsync recusa qualquer outro valor, para qualquer chamador de Contracts). RowVersion
+/// IsAuthorizedAsync recusa qualquer outro valor, para qualquer chamador de Commands/Queries da Application). RowVersion
 /// vem do If-Match (arquitetura/06). Auditado pelo evento ChamadoAtribuido.
 /// </summary>
 public sealed record AtribuirChamadoCommand(

@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore.Metadata.Builders;
 namespace Chamados.Infrastructure.Persistence.Configurations.Catalogo;
 
 /// <summary>
-/// Mapeamento EF Core de CategoriaDeServico (Catalogo.Domain), entidade majoritariamente
+/// Mapeamento EF Core de CategoriaDeServico (Domain.Entities.Catalogo), entidade majoritariamente
 /// anêmica (plano-de-arquitetura.md secao 2). Todas as propriedades têm setter privado e não
 /// há construtor público sem parâmetro (só o factory Criar(...)) — EF Core precisa acessar o
 /// backing field diretamente (arquitetura/02-dominio-hibrido.md: "auto-propriedade com setter

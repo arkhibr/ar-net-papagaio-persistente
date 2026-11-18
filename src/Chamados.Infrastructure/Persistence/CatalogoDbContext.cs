@@ -6,7 +6,7 @@ namespace Chamados.Infrastructure.Persistence;
 /// DbContext do módulo Catalogo. Só mapeia entidades do próprio módulo (CategoriaDeServico,
 /// Equipe, MembroDeEquipe) — nunca um DbSet/IEntityTypeConfiguration de outro módulo (Chamados), regra
 /// sem exceção de arquitetura/04-comunicacao-entre-modulos.md e arquitetura/01. internal:
-/// Catalogo permanece 2 projetos, Infrastructure fundida no mesmo assembly (arquitetura/01).
+/// Catalogo e Chamados compartilham o assembly de Infrastructure (arquitetura/01).
 /// </summary>
 internal sealed class CatalogoDbContext : DbContext
 {

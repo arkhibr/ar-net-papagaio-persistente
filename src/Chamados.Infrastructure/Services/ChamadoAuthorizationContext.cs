@@ -7,7 +7,7 @@ namespace Chamados.Infrastructure.Services;
 /// Implementação de IChamadosAuthorizationContext: perguntas de vínculo ator-chamado, uma por
 /// intenção (M10 de achados.md). Lê só a projeção necessária do chamado (sem rastreamento,
 /// arquitetura/27), uma vez por chamado por requisição, e consulta o vínculo técnico-equipe no
-/// Catálogo via Catalogo.Contracts (arquitetura/04).
+/// Catálogo via Chamados.Application.Queries.Catalogo (arquitetura/04).
 /// </summary>
 internal sealed class ChamadoAuthorizationContext : IChamadosAuthorizationContext
 {

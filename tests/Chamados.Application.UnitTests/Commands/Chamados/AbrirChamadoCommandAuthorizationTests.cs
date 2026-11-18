@@ -5,7 +5,7 @@ namespace Chamados.Application.UnitTests.Commands.Chamados;
 
 /// <summary>
 /// AbrirChamadoCommand.IsAuthorizedAsync: o SolicitanteId precisa ser o próprio usuário
-/// autenticado, para qualquer chamador de Contracts (item 7 das melhorias; mesma regra de
+/// autenticado, para qualquer chamador de Commands/Queries da Application (item 7 das melhorias; mesma regra de
 /// AtribuirChamadoCommand, A1 de achados.md).
 /// </summary>
 public class AbrirChamadoCommandAuthorizationTests

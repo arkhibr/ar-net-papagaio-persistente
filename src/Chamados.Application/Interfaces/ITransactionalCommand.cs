@@ -5,7 +5,7 @@ namespace Chamados.Application.Interfaces;
 /// UnitOfWorkBehavior (arquitetura/25-transacao-e-unit-of-work.md). Query nunca implementa
 /// este marcador: leitura não tem transação de escrita nem commit (arquitetura/27-leitura-e-query-side.md).
 ///
-/// Decisão registrada (api-e-composicao, lacuna deste SharedKernel): não existia marcador de
+/// Decisão registrada (api-e-composicao, lacuna da Application): não existia marcador de
 /// mutação antes desta rodada. Reaproveitar IIdempotentCommand como o marcador de mutação foi
 /// descartado porque as duas coisas são ortogonais — idempotência é sobre reenvio da mesma
 /// requisição (nem todo Command que muta precisa disso; nem todo Command idempotente
