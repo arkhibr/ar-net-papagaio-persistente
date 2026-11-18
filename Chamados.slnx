@@ -8,6 +8,7 @@
   <Folder Name="/tests/">
     <Project Path="tests/Chamados.Api.IntegrationTests/Chamados.Api.IntegrationTests.csproj" />
     <Project Path="tests/Chamados.Application.UnitTests/Chamados.Application.UnitTests.csproj" />
+    <Project Path="tests/Chamados.ArchitectureTests/Chamados.ArchitectureTests.csproj" />
     <Project Path="tests/Chamados.Domain.UnitTests/Chamados.Domain.UnitTests.csproj" />
   </Folder>
 </Solution>
