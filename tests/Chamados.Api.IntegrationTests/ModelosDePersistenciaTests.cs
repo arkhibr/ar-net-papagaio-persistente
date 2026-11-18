@@ -29,21 +29,23 @@ public sealed class ModelosDePersistenciaTests : IDisposable
     }
 
     [Fact]
-    public void ChamadosDbContext_mapeia_so_tabelas_de_Chamados()
+    public void ChamadosDbContext_mapeia_exatamente_as_tabelas_de_Chamados()
     {
         var tabelas = Tabelas(TipoDoContexto("ChamadosDbContext"));
 
-        Assert.NotEmpty(tabelas);
-        Assert.All(tabelas, t => Assert.StartsWith("Chamados", t));
+        Assert.Equal(
+            new[] { "Chamados", "ChamadosIdempotencyRecords", "ChamadosRegistrosAuditoria" }.Order(),
+            tabelas.Order());
     }
 
     [Fact]
-    public void CatalogoDbContext_nao_mapeia_tabelas_de_Chamados()
+    public void CatalogoDbContext_mapeia_exatamente_as_tabelas_do_Catalogo()
     {
         var tabelas = Tabelas(TipoDoContexto("CatalogoDbContext"));
 
-        Assert.NotEmpty(tabelas);
-        Assert.DoesNotContain(tabelas, t => t.StartsWith("Chamados", StringComparison.Ordinal));
+        Assert.Equal(
+            new[] { "CategoriasDeServico", "SlasDeCategoria", "Equipes", "MembrosDeEquipe" }.Order(),
+            tabelas.Order());
     }
 
     // Por nome: os DbContexts são internal e mudam de assembly nesta refatoração.
