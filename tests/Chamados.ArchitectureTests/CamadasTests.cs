@@ -17,6 +17,13 @@ public class CamadasTests
             resultado.IsSuccessful,
             "Tipos violando a regra: " + string.Join(", ", resultado.FailingTypeNames ?? []));
 
+    /// <summary>NetArchTest considera sucesso uma seleção vazia; esta guarda evita regras vacuamente verdadeiras.</summary>
+    internal static PredicateList NaoVazia(PredicateList selecao, string descricao)
+    {
+        Assert.True(selecao.GetTypes().Any(), $"A seleção da regra está vazia (regra vacuosa): {descricao}");
+        return selecao;
+    }
+
     [Fact]
     public void Domain_nao_depende_de_outra_camada_nem_de_framework() =>
         AssertSucesso(Types.InAssembly(Domain).ShouldNot().HaveDependencyOnAny(
@@ -35,7 +42,7 @@ public class CamadasTests
 
     [Fact]
     public void Controllers_nao_dependem_de_Infrastructure() =>
-        AssertSucesso(Types.InAssembly(Api)
-            .That().ResideInNamespace("Chamados.Api.Controllers")
+        AssertSucesso(NaoVazia(Types.InAssembly(Api)
+            .That().ResideInNamespace("Chamados.Api.Controllers"), "Chamados.Api.Controllers")
             .ShouldNot().HaveDependencyOn("Chamados.Infrastructure").GetResult());
 }
