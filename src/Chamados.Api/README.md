@@ -2,7 +2,7 @@
 
 Projeto de borda do sistema de chamados. Ele cumpre três papéis no mesmo processo:
 
-- **Composition root:** registra o `SharedKernel` e os módulos (`AddChamadosModule`, `AddCatalogoModule`) em `Program.cs`.
+- **Composition root:** registra as camadas (`AddApplication`, `AddInfrastructure`) em `Program.cs`.
 - **API de negócio:** controllers finos sob `/api/v1/*`, que traduzem HTTP em Command/Query (`ISender`) e `Result` em resposta HTTP (`arquitetura/09`, `arquitetura/06`).
 - **BFF do Angular:** termina a autenticação, guarda a sessão no servidor, expõe a sessão por cookie e valida CSRF. É a Topologia A de `arquitetura/17`. O código fica em `Bff/` e `Controllers/Auth/`.
 
@@ -38,7 +38,7 @@ Bff/
 ## Como rodar
 
 ```bash
-cd src/Api
+cd src/Chamados.Api
 dotnet run            # profile http, Development, http://localhost:5080
 ```
 
@@ -47,7 +47,7 @@ Em Development, a Api cria o schema dos três bancos SQLite na partida (`EnsureC
 Seed do Catálogo (equipes, categorias, SLAs e membros com ids fixos; depois também dá para manter tudo pela API de administração, papel `Supervisor`, `contratos-front.md` seção 7.12):
 
 ```bash
-sqlite3 src/Api/catalogo.db < scripts/seed/catalogo.sql
+sqlite3 src/Chamados.Api/catalogo.db < scripts/seed/catalogo.sql
 ```
 
 Com o Angular: `cd client && npx ng serve`. O `proxy.conf.json` repassa `/api`, `/auth` e `/dev` para `http://localhost:5080`, então o navegador vê uma origem só.
@@ -55,9 +55,9 @@ Com o Angular: `cd client && npx ng serve`. O `proxy.conf.json` repassa `/api`, 
 Usuário do login local:
 
 ```bash
-dotnet run --project src/Api -- criar-usuario maria Solicitante,Tecnico   # imprime a senha uma vez
-dotnet run --project src/Api -- redefinir-senha maria                     # senha nova, derruba as sessões
-dotnet run --project src/Api -- definir-nome maria "Maria Silva"          # nome de exibição
+dotnet run --project src/Chamados.Api -- criar-usuario maria Solicitante,Tecnico   # imprime a senha uma vez
+dotnet run --project src/Chamados.Api -- redefinir-senha maria                     # senha nova, derruba as sessões
+dotnet run --project src/Chamados.Api -- definir-nome maria "Maria Silva"          # nome de exibição
 ```
 
 `criar-usuario` também aceita o nome como terceiro argumento: `criar-usuario maria Solicitante "Maria Silva"`.

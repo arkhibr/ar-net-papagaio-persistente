@@ -83,10 +83,10 @@ Não há autocadastro. Quem tem acesso ao servidor da Api cria e mantém os usu�
 
 ```bash
 # cria o usuário e imprime a senha uma única vez
-dotnet run --project src/Api -- criar-usuario <login> <Papel>[,<Papel>...]
+dotnet run --project src/Chamados.Api -- criar-usuario <login> <Papel>[,<Papel>...]
 
 # gera senha nova e encerra todas as sessões abertas do usuário
-dotnet run --project src/Api -- redefinir-senha <login>
+dotnet run --project src/Chamados.Api -- redefinir-senha <login>
 ```
 
 Papéis: `Solicitante`, `Tecnico`, `Supervisor`. O login não diferencia maiúsculas de minúsculas.
@@ -104,4 +104,4 @@ Para começar com dados de exemplo, `scripts/seed/catalogo.sql` cria três equip
 
 **Em desenvolvimento**, a página **Entrar** tem também a seção "Entrar como (desenvolvimento)", para entrar com uma persona (um id e papéis) sem senha. Ela não existe em produção.
 
-Para rodar o sistema localmente, veja `src/Api/README.md`.
+Para rodar o sistema localmente, veja `src/Chamados.Api/README.md`.
