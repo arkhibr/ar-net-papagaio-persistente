@@ -2,7 +2,7 @@
 --
 -- Uso (com a Api já tendo subido uma vez em Development, para o EnsureCreated criar o schema;
 -- um catalogo.db anterior à tabela Equipes precisa ser apagado antes):
---   sqlite3 src/Api/catalogo.db < scripts/seed/catalogo.sql
+--   sqlite3 src/Chamados.Api/catalogo.db < scripts/seed/catalogo.sql
 --
 -- Pode rodar de novo: apaga e recria só as linhas com os ids deste arquivo.
 -- Ids em maiúsculas, como o EF Core grava Guid no SQLite.
