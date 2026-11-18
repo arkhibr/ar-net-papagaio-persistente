@@ -1,5 +1,4 @@
 using Chamados.Application;
-using Chamados.Domain;
 using Microsoft.EntityFrameworkCore;
 using SharedKernel;
 

@@ -1,4 +1,4 @@
-namespace SharedKernel;
+namespace Chamados.Domain.Common;
 
 /// <summary>
 /// Exceção lançada quando um invariante de domínio é violado dentro de um agregado.

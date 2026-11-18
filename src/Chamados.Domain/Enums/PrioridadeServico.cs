@@ -1,4 +1,4 @@
-namespace Catalogo.Contracts;
+namespace Chamados.Domain.Enums;
 
 /// <summary>
 /// Prioridade tal como o módulo Catalogo a conhece, usada para resolver o SLA de uma

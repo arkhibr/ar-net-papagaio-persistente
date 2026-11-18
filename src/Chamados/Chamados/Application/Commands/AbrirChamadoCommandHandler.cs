@@ -1,6 +1,5 @@
 using Catalogo.Contracts;
 using Chamados.Contracts;
-using Chamados.Domain;
 using SharedKernel;
 using Mediator;
 

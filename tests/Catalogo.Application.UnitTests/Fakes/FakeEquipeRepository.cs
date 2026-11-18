@@ -1,6 +1,5 @@
 using Catalogo.Application;
 using Catalogo.Contracts;
-using Catalogo.Domain;
 
 namespace Catalogo.Application.UnitTests.Fakes;
 

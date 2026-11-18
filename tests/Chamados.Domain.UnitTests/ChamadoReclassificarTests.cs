@@ -1,5 +1,4 @@
 using Chamados.Contracts;
-using Chamados.Domain;
 using SharedKernel;
 using Xunit;
 

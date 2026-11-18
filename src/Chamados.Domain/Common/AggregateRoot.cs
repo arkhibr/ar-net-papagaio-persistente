@@ -1,4 +1,4 @@
-namespace SharedKernel.Domain;
+namespace Chamados.Domain.Common;
 
 /// <summary>
 /// Base mínima de agregado que acumula eventos de domínio. O agregado só registra o que

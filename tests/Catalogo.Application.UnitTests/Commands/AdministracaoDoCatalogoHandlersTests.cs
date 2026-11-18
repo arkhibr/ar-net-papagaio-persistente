@@ -1,7 +1,6 @@
 using Catalogo.Application.Commands;
 using Catalogo.Application.UnitTests.Fakes;
 using Catalogo.Contracts;
-using Catalogo.Domain;
 using SharedKernel;
 using Xunit;
 

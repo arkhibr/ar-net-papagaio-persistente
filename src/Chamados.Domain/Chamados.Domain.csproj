@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Chamados.Domain</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Camada mais interna: sem referência de projeto e sem pacote de framework
+       (EF Core, Mediator, FluentValidation). Garantido por Chamados.ArchitectureTests. -->
+
+</Project>

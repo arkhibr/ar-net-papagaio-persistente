@@ -1,5 +1,4 @@
 using Catalogo.Contracts;
-using Catalogo.Domain;
 using SharedKernel;
 using Xunit;
 

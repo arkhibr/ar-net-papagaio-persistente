@@ -1,7 +1,5 @@
-using Catalogo.Contracts;
-using SharedKernel;
 
-namespace Catalogo.Domain;
+namespace Chamados.Domain.Entities.Catalogo;
 
 /// <summary>
 /// Categoria de serviço com a equipe responsável e o SLA de cada prioridade
@@ -13,7 +11,7 @@ namespace Catalogo.Domain;
 /// Uma categoria nunca é apagada, só inativada (B6 de achados.md): chamados antigos continuam
 /// apontando para ela, e a categoria inativa só deixa de aceitar chamado novo.
 /// </summary>
-internal sealed class CategoriaDeServico
+public sealed class CategoriaDeServico
 {
     public const int TamanhoMaximoDoNome = 200;
 
@@ -115,4 +113,4 @@ internal sealed class CategoriaDeServico
 }
 
 /// <summary>SLA de uma prioridade dentro de uma categoria (tabela de referência SlasDeCategoria).</summary>
-internal sealed record SlaDaCategoria(PrioridadeServico Prioridade, int Horas);
+public sealed record SlaDaCategoria(PrioridadeServico Prioridade, int Horas);

@@ -1,8 +1,5 @@
-using Chamados.Contracts;
-using SharedKernel;
-using SharedKernel.Domain;
 
-namespace Chamados.Domain;
+namespace Chamados.Domain.Events.Chamados;
 
 /// <summary>
 /// Eventos de domínio auditáveis do Chamado (arquitetura/21-auditoria.md). O agregado descreve
@@ -10,7 +7,7 @@ namespace Chamados.Domain;
 /// (ChamadosUnitOfWork). Só as operações do subconjunto auditado da especificação
 /// (abertura, atribuição, resolução, escalonamento) levantam evento.
 /// </summary>
-internal abstract record EventoAuditavelDoChamado(Guid ChamadoId) : IDomainEvent, IAuditable
+public abstract record EventoAuditavelDoChamado(Guid ChamadoId) : IDomainEvent, IAuditable
 {
     public abstract string Acao { get; }
     public string TipoRecurso => "Chamado";
@@ -20,21 +17,21 @@ internal abstract record EventoAuditavelDoChamado(Guid ChamadoId) : IDomainEvent
     public virtual string? Motivo => null;
 }
 
-internal sealed record ChamadoAberto(Guid ChamadoId, PrioridadeChamado Prioridade, DateTimeOffset PrazoSla)
+public sealed record ChamadoAberto(Guid ChamadoId, PrioridadeChamado Prioridade, DateTimeOffset PrazoSla)
     : EventoAuditavelDoChamado(ChamadoId)
 {
     public override string Acao => "ChamadoAberto";
     public override string? ValorNovo => $"Status={StatusChamado.Aberto};Prioridade={Prioridade};PrazoSla={PrazoSla:O}";
 }
 
-internal sealed record ChamadoAtribuido(Guid ChamadoId, Guid TecnicoId) : EventoAuditavelDoChamado(ChamadoId)
+public sealed record ChamadoAtribuido(Guid ChamadoId, Guid TecnicoId) : EventoAuditavelDoChamado(ChamadoId)
 {
     public override string Acao => "ChamadoAtribuido";
     public override string? ValorAnterior => $"Status={StatusChamado.Aberto}";
     public override string? ValorNovo => $"Status={StatusChamado.EmAtendimento};TecnicoAtribuidoId={TecnicoId}";
 }
 
-internal sealed record ChamadoResolvido(Guid ChamadoId, string NotaResolucao) : EventoAuditavelDoChamado(ChamadoId)
+public sealed record ChamadoResolvido(Guid ChamadoId, string NotaResolucao) : EventoAuditavelDoChamado(ChamadoId)
 {
     public override string Acao => "ChamadoResolvido";
     public override string? ValorAnterior => $"Status={StatusChamado.EmAtendimento}";
@@ -42,7 +39,7 @@ internal sealed record ChamadoResolvido(Guid ChamadoId, string NotaResolucao) : 
     public override string? Motivo => NotaResolucao;
 }
 
-internal sealed record ChamadoEscalonado(Guid ChamadoId, DateTimeOffset? EscalonadoAntesEm, DateTimeOffset EscalonadoEm)
+public sealed record ChamadoEscalonado(Guid ChamadoId, DateTimeOffset? EscalonadoAntesEm, DateTimeOffset EscalonadoEm)
     : EventoAuditavelDoChamado(ChamadoId)
 {
     public override string Acao => "ChamadoEscalonado";

@@ -26,7 +26,7 @@ internal sealed class RegistroAuditoriaEntity
     }
 
     public static RegistroAuditoriaEntity De(
-        SharedKernel.IAuditable evento, SharedKernel.ICurrentUser ator, DateTimeOffset agora, string? correlationId) => new()
+        IAuditable evento, SharedKernel.ICurrentUser ator, DateTimeOffset agora, string? correlationId) => new()
     {
         Id = Guid.NewGuid(),
         OccurredAt = agora,

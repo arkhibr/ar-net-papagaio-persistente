@@ -1,7 +1,6 @@
 using System.Diagnostics;
 using Microsoft.EntityFrameworkCore;
 using SharedKernel;
-using SharedKernel.Domain;
 
 namespace Chamados.Infrastructure;
 

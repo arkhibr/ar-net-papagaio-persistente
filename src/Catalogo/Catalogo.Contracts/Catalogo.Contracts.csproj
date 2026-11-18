@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <ProjectReference Include="../../SharedKernel/SharedKernel.csproj" />
+    <ProjectReference Include="../../Chamados.Domain/Chamados.Domain.csproj" />
   </ItemGroup>
 
 </Project>

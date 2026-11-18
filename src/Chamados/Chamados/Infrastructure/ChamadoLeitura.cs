@@ -58,7 +58,7 @@ internal sealed class ChamadoLeitura : IChamadoLeitura
         PaginarAsync(_dbContext.Chamados.Where(c => c.EquipeId == equipeId), page, pageSize, cancellationToken);
 
     private static async Task<PagedResult<ChamadoResumoDto>> PaginarAsync(
-        IQueryable<Domain.Chamado> filtrados, int page, int pageSize, CancellationToken cancellationToken)
+        IQueryable<Chamado> filtrados, int page, int pageSize, CancellationToken cancellationToken)
     {
         var total = await filtrados.CountAsync(cancellationToken);
 

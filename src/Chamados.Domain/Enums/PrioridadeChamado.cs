@@ -1,4 +1,4 @@
-namespace Chamados.Contracts;
+namespace Chamados.Domain.Enums;
 
 /// <summary>
 /// Prioridade do chamado, escolhida pelo solicitante na abertura (especificacao-clarificada.md,

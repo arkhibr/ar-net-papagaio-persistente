@@ -1,4 +1,4 @@
-namespace SharedKernel;
+namespace Chamados.Domain.Common;
 
 /// <summary>
 /// Marca um evento de domínio que deve virar registro de auditoria (arquitetura/21-auditoria.md,

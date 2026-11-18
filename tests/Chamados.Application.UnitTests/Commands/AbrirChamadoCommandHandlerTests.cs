@@ -2,7 +2,6 @@ using Catalogo.Contracts;
 using Chamados.Application.Commands;
 using Chamados.Application.UnitTests.Fakes;
 using Chamados.Contracts;
-using Chamados.Domain;
 using Xunit;
 
 namespace Chamados.Application.UnitTests.Commands;

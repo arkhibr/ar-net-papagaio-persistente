@@ -1,4 +1,3 @@
-using Chamados.Domain;
 
 namespace Chamados.Application;
 

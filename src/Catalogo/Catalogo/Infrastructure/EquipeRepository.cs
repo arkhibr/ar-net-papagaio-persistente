@@ -1,6 +1,5 @@
 using Catalogo.Application;
 using Catalogo.Contracts;
-using Catalogo.Domain;
 using Microsoft.EntityFrameworkCore;
 
 namespace Catalogo.Infrastructure;

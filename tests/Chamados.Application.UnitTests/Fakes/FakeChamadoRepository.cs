@@ -1,5 +1,4 @@
 using Chamados.Application;
-using Chamados.Domain;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

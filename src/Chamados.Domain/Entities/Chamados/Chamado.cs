@@ -1,17 +1,14 @@
-using Chamados.Contracts;
-using SharedKernel;
-using SharedKernel.Domain;
 
-namespace Chamados.Domain;
+namespace Chamados.Domain.Entities.Chamados;
 
 /// <summary>
 /// Agregado rico do módulo Chamados. Construtor privado + factory Abrir(...).
 /// Núcleo funcional puro: nunca lê relógio (TimeProvider é resolvido pela Application
 /// e o DateTimeOffset chega aqui como parâmetro), nunca conhece ator/autorização
 /// (isso é Application, ver plano-de-arquitetura.md secao 2 e arquitetura/02-dominio-hibrido.md).
-/// internal: única superfície pública do módulo é Chamados.Contracts (arquitetura/01).
+/// Público: camada Domain é consumida por Application, Infrastructure e Api.
 /// </summary>
-internal sealed class Chamado : AggregateRoot
+public sealed class Chamado : AggregateRoot
 {
     public Guid Id { get; }
     public Guid SolicitanteId { get; }

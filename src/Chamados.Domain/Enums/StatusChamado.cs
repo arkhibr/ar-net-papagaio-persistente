@@ -1,4 +1,4 @@
-namespace Chamados.Contracts;
+namespace Chamados.Domain.Enums;
 
 /// <summary>
 /// Estado do ciclo de vida do Chamado. Escalonado NÃO é um estado: é uma marca
