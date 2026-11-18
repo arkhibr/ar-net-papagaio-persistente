@@ -1,7 +1,9 @@
 using Microsoft.AspNetCore.DataProtection.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using SharedKernel;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
 
 namespace Api.Bff;
 

@@ -1,6 +1,4 @@
-using Catalogo.Contracts;
 using Mediator;
-using SharedKernel;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

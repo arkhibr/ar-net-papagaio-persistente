@@ -1,6 +1,4 @@
-using Catalogo.Application.Queries;
 using Catalogo.Application.UnitTests.Fakes;
-using Catalogo.Contracts;
 using Xunit;
 
 namespace Catalogo.Application.UnitTests.Queries;

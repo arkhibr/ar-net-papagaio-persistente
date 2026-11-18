@@ -1,5 +1,4 @@
 using System.Text.Json;
-using SharedKernel;
 using Xunit;
 
 namespace SharedKernel.UnitTests;

@@ -5,7 +5,9 @@ using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.RateLimiting;
-using SharedKernel;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
 
 namespace Api.Controllers.Auth;
 

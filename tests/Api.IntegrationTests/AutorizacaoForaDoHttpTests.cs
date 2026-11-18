@@ -1,8 +1,14 @@
-using Catalogo.Contracts;
-using Chamados.Contracts;
+using Chamados.Application.Commands.Catalogo;
+using Chamados.Application.Queries.Catalogo;
+using Chamados.Application.Interfaces.Catalogo;
+using Chamados.Application.Commands.Chamados;
+using Chamados.Application.Queries.Chamados;
+using Chamados.Application.Interfaces.Chamados;
 using Mediator;
 using Microsoft.Extensions.DependencyInjection;
-using SharedKernel;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
 
 namespace Api.IntegrationTests;
 

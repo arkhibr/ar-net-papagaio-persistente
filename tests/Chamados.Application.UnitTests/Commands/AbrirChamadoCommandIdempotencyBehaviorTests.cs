@@ -1,11 +1,6 @@
-using Catalogo.Contracts;
-using Chamados.Application.Commands;
 using Chamados.Application.UnitTests.Fakes;
-using Chamados.Contracts;
 using Mediator;
 using Microsoft.Extensions.Options;
-using SharedKernel;
-using SharedKernel.Messaging;
 using Xunit;
 
 namespace Chamados.Application.UnitTests.Commands;

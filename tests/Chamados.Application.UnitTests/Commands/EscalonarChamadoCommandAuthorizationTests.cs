@@ -1,5 +1,4 @@
 using Chamados.Application.UnitTests.Fakes;
-using Chamados.Contracts;
 using Xunit;
 
 namespace Chamados.Application.UnitTests.Commands;

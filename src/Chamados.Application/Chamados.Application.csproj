@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Chamados.Application</RootNamespace>
+    <!-- Handlers e validators ficam internal; o gerador do Mediator roda só aqui e gera o único
+         AddMediator() da solution, chamado por AddApplication(). -->
+    <MediatorInternalHandlers>true</MediatorInternalHandlers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Chamados.Domain/Chamados.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Chamados.Application.UnitTests" />
+    <InternalsVisibleTo Include="Catalogo.Application.UnitTests" />
+    <InternalsVisibleTo Include="SharedKernel.UnitTests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+    <PackageReference Include="Mediator.Abstractions" />
+    <PackageReference Include="Mediator.SourceGenerator">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+  </ItemGroup>
+
+</Project>

@@ -1,7 +1,9 @@
 using Api.Infrastructure;
 using Api.Pagination;
 using Asp.Versioning;
-using Chamados.Contracts;
+using Chamados.Application.Commands.Chamados;
+using Chamados.Application.Queries.Chamados;
+using Chamados.Application.Interfaces.Chamados;
 using Mediator;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

@@ -1,5 +1,3 @@
-using Chamados.Contracts;
-using SharedKernel;
 using Xunit;
 
 namespace Chamados.Domain.UnitTests;

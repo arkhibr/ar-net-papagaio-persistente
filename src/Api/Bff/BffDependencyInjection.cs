@@ -7,7 +7,9 @@ using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
-using SharedKernel;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
 
 namespace Api.Bff;
 

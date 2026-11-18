@@ -1,6 +1,8 @@
 using Api.Infrastructure;
 using Asp.Versioning;
-using Catalogo.Contracts;
+using Chamados.Application.Commands.Catalogo;
+using Chamados.Application.Queries.Catalogo;
+using Chamados.Application.Interfaces.Catalogo;
 using Mediator;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;

@@ -1,5 +1,3 @@
-using Catalogo.Contracts;
-using SharedKernel;
 using Xunit;
 
 namespace Catalogo.Domain.UnitTests;

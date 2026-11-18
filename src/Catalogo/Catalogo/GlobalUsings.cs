@@ -1,3 +1,14 @@
+global using Chamados.Application.Behaviors;
+global using Chamados.Application.Commands.Catalogo;
+global using Chamados.Application.Commands.Chamados;
+global using Chamados.Application.Common;
+global using Chamados.Application.Exceptions;
+global using Chamados.Application.Interfaces;
+global using Chamados.Application.Interfaces.Catalogo;
+global using Chamados.Application.Interfaces.Chamados;
+global using Chamados.Application.Queries.Catalogo;
+global using Chamados.Application.Queries.Chamados;
+global using Chamados.Application.Routing;
 global using Chamados.Domain.Common;
 global using Chamados.Domain.Entities.Catalogo;
 global using Chamados.Domain.Entities.Chamados;

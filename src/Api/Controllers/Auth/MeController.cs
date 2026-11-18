@@ -2,7 +2,9 @@ using Api.Bff;
 using Asp.Versioning;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using SharedKernel;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
 
 namespace Api.Controllers.Auth;
 

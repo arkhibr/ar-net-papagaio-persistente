@@ -1,7 +1,5 @@
 using FluentValidation;
 using Mediator;
-using SharedKernel;
-using SharedKernel.Messaging;
 using Xunit;
 
 namespace SharedKernel.UnitTests;
@@ -70,7 +68,7 @@ public class ValidationBehaviorTests
             return ValueTask.FromResult(Result<Guid>.Success(Guid.NewGuid()));
         };
 
-        var excecao = await Assert.ThrowsAsync<SharedKernel.ValidationException>(
+        var excecao = await Assert.ThrowsAsync<Chamados.Application.Exceptions.ValidationException>(
             () => behavior.Handle(mensagem, next, CancellationToken.None).AsTask());
 
         Assert.Equal(0, chamadasAoHandler); // handler nunca roda com entrada mal formada

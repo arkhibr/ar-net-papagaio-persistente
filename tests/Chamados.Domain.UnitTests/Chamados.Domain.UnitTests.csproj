@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../../src/Chamados/Chamados/Chamados.csproj" />
+    <ProjectReference Include="../../src/Chamados.Domain/Chamados.Domain.csproj" />
   </ItemGroup>
 
 </Project>

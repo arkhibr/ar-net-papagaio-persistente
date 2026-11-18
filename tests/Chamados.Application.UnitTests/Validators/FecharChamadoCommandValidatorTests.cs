@@ -1,5 +1,3 @@
-using Chamados.Application.Commands;
-using Chamados.Contracts;
 using FluentValidation.TestHelper;
 using Xunit;
 

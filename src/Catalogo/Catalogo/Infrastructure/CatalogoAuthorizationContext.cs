@@ -1,4 +1,3 @@
-using Catalogo.Contracts;
 
 namespace Catalogo.Infrastructure;
 

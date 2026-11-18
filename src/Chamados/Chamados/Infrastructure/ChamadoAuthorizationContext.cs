@@ -1,5 +1,3 @@
-using Catalogo.Contracts;
-using Chamados.Contracts;
 using Mediator;
 using Microsoft.EntityFrameworkCore;
 

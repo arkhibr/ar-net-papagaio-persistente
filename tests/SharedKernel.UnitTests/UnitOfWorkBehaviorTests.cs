@@ -1,5 +1,4 @@
 using Mediator;
-using SharedKernel.Messaging;
 using Xunit;
 
 namespace SharedKernel.UnitTests;

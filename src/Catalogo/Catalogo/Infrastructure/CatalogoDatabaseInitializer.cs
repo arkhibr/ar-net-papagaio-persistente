@@ -1,4 +1,3 @@
-using SharedKernel;
 
 namespace Catalogo.Infrastructure;
 

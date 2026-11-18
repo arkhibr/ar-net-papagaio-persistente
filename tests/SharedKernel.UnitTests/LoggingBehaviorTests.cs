@@ -1,6 +1,5 @@
 using Mediator;
 using Microsoft.Extensions.Logging;
-using SharedKernel.Messaging;
 using Xunit;
 
 namespace SharedKernel.UnitTests;

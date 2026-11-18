@@ -1,3 +1,4 @@
+using Chamados.Application;
 using Api.Bff;
 using Api.Infrastructure;
 using System.Text.Encodings.Web;
@@ -8,24 +9,18 @@ using Chamados;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.Extensions.WebEncoders;
-using SharedKernel;
-using SharedKernel.Messaging;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
+using Chamados.Application.Behaviors;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// --- Composição raiz (arquitetura/01-estrutura-de-projetos-monolito-modular.md, "Como Api
-// compõe o sistema"): SharedKernelPipeline primeiro (behaviors genéricos), depois cada módulo. ---
+// Composição raiz: Application (Mediator, rotas, validators, behaviors) e depois Infrastructure de cada contexto.
 builder.Services
-    .AddSharedKernelPipeline()
+    .AddApplication()
     .AddChamadosModule(builder.Configuration)
     .AddCatalogoModule(builder.Configuration);
-
-// ISender único que os controllers injetam: CompositeSender (Api/Infrastructure/CompositeSender.cs)
-// roteia para o IMediator keyed do módulo dono do tipo da mensagem — necessário porque cada
-// módulo gera o próprio Mediator.Mediator (Mediator.SourceGenerator local a cada assembly), e
-// só um "ISender sem chave" venceria por TryAdd se registrado ingenuamente (ver comentário da
-// classe). Nunca resolver ISender/IMediator sem chave diretamente dos módulos a partir daqui.
-builder.Services.AddScoped<Mediator.ISender, CompositeSender>();
 
 // ICurrentUser: implementação real lendo HttpContext.User, registrada aqui (composição raiz),
 // nunca em SharedKernel/módulo (arquitetura/11-autenticacao-e-sessao.md, "Domain nunca depende

@@ -1,7 +1,4 @@
-using Chamados.Application;
-using Chamados.Contracts;
 using Microsoft.EntityFrameworkCore;
-using SharedKernel;
 
 namespace Chamados.Infrastructure;
 

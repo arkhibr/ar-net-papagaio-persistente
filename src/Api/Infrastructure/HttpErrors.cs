@@ -28,7 +28,7 @@ internal static class HttpErrors
         ComErros(StatusCodes.Status400BadRequest, "validacao", "Um ou mais campos são inválidos",
             "Um ou mais campos são inválidos.", erros);
 
-    public static ProblemDetails Validation(IEnumerable<SharedKernel.ValidationError> erros) =>
+    public static ProblemDetails Validation(IEnumerable<Chamados.Application.Exceptions.ValidationError> erros) =>
         Validation(erros.Select(e => new ErroDeCampo(Pointer(e.PropertyName), Codigo(e.ErrorCode), e.ErrorMessage)));
 
     public static ProblemDetails Validation(ModelStateDictionary modelState) =>

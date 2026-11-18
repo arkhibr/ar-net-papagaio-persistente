@@ -1,5 +1,3 @@
-using Catalogo.Contracts;
-using Chamados.Application;
 using Mediator;
 
 namespace Chamados.Infrastructure;

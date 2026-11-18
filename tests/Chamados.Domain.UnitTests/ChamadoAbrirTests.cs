@@ -1,4 +1,3 @@
-using Chamados.Contracts;
 using Xunit;
 
 namespace Chamados.Domain.UnitTests;

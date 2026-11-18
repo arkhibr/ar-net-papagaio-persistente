@@ -1,4 +1,3 @@
-using SharedKernel.Modules;
 
 namespace SharedKernel.UnitTests;
 

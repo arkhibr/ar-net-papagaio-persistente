@@ -1,4 +1,3 @@
-using Chamados.Application;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

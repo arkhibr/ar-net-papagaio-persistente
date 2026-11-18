@@ -1,10 +1,16 @@
 using System.Net;
-using Catalogo.Contracts;
-using Chamados.Contracts;
+using Chamados.Application.Commands.Catalogo;
+using Chamados.Application.Queries.Catalogo;
+using Chamados.Application.Interfaces.Catalogo;
+using Chamados.Application.Commands.Chamados;
+using Chamados.Application.Queries.Chamados;
+using Chamados.Application.Interfaces.Chamados;
 using FluentValidation;
 using Microsoft.Extensions.DependencyInjection;
-using SharedKernel;
-using SharedKernel.Modules;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
+using Chamados.Application.Routing;
 
 namespace Api.IntegrationTests;
 

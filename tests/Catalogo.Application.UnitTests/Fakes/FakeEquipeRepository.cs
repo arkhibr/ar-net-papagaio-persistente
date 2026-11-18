@@ -1,5 +1,3 @@
-using Catalogo.Application;
-using Catalogo.Contracts;
 
 namespace Catalogo.Application.UnitTests.Fakes;
 
@@ -31,10 +29,10 @@ internal sealed class FakeEquipeRepository : IEquipeRepository
 }
 
 /// <summary>Registra as chaves invalidadas.</summary>
-internal sealed class FakeCacheInvalidator : SharedKernel.ICacheInvalidator
+internal sealed class FakeCacheInvalidator : ICacheInvalidator
 {
     public List<string> Invalidadas { get; } = [];
 
-    public void InvalidarGlobal<TQuery>(string cacheKey) where TQuery : SharedKernel.IGlobalCacheableQuery =>
+    public void InvalidarGlobal<TQuery>(string cacheKey) where TQuery : IGlobalCacheableQuery =>
         Invalidadas.Add(cacheKey);
 }

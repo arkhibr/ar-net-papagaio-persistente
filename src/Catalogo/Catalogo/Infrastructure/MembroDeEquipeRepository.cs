@@ -1,4 +1,3 @@
-using Catalogo.Application;
 using Microsoft.EntityFrameworkCore;
 
 namespace Catalogo.Infrastructure;

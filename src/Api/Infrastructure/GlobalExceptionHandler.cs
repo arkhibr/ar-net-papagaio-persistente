@@ -1,6 +1,8 @@
 using Microsoft.AspNetCore.Diagnostics;
-using SharedKernel;
-using SharedKernel.Messaging;
+using Chamados.Application.Common;
+using Chamados.Application.Exceptions;
+using Chamados.Application.Interfaces;
+using Chamados.Application.Behaviors;
 
 namespace Api.Infrastructure;
 
@@ -28,7 +30,7 @@ internal sealed class GlobalExceptionHandler : IExceptionHandler
     {
         var problemDetails = exception switch
         {
-            SharedKernel.ValidationException validacao => HttpErrors.Validation(validacao.Errors),
+            Chamados.Application.Exceptions.ValidationException validacao => HttpErrors.Validation(validacao.Errors),
             DomainException dominio => HttpErrors.DomainAnomaly(dominio.Message),
             AuthorizationDeniedException negado => HttpErrors.Forbidden(negado.Message),
             ResourceNotFoundException => HttpErrors.NotFound(),

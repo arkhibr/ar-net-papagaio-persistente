@@ -1,4 +1,3 @@
-using SharedKernel.Modules;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

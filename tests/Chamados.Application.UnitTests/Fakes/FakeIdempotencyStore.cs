@@ -1,5 +1,3 @@
-using SharedKernel;
-using SharedKernel.Messaging;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

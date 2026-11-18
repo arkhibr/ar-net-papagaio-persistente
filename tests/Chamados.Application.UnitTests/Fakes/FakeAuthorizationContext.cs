@@ -1,4 +1,3 @@
-using Chamados.Contracts;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

@@ -1,4 +1,3 @@
-using Catalogo.Application;
 
 namespace Catalogo.Application.UnitTests.Fakes;
 

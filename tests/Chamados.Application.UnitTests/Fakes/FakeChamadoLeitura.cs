@@ -1,6 +1,3 @@
-using Chamados.Application;
-using Chamados.Contracts;
-using SharedKernel;
 
 namespace Chamados.Application.UnitTests.Fakes;
 

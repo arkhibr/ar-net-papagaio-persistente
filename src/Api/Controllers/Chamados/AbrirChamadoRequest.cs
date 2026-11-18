@@ -1,4 +1,6 @@
-using Chamados.Contracts;
+using Chamados.Application.Commands.Chamados;
+using Chamados.Application.Queries.Chamados;
+using Chamados.Application.Interfaces.Chamados;
 
 namespace Api.Controllers.Chamados;
 

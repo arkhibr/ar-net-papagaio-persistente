@@ -1,7 +1,4 @@
-using Chamados.Application.Queries;
 using Chamados.Application.UnitTests.Fakes;
-using Chamados.Contracts;
-using SharedKernel;
 using Xunit;
 
 namespace Chamados.Application.UnitTests.Queries;
