@@ -13,8 +13,6 @@
 
   <ItemGroup>
     <InternalsVisibleTo Include="Chamados.Application.UnitTests" />
-    <InternalsVisibleTo Include="Catalogo.Application.UnitTests" />
-    <InternalsVisibleTo Include="SharedKernel.UnitTests" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,3 +1,4 @@
+global using Chamados.Application;
 global using Chamados.Application.Behaviors;
 global using Chamados.Application.Commands.Catalogo;
 global using Chamados.Application.Commands.Chamados;
