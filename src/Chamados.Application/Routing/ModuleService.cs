@@ -2,7 +2,7 @@ using Microsoft.Extensions.DependencyInjection;
 
 namespace Chamados.Application.Routing;
 
-public sealed class ModuleService<T> : IModuleService<T>
+internal sealed class ModuleService<T> : IModuleService<T>
     where T : notnull
 {
     private readonly IServiceProvider _serviceProvider;

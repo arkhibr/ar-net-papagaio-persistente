@@ -3,7 +3,7 @@ using Microsoft.Extensions.Caching.Memory;
 namespace Chamados.Application.Behaviors;
 
 /// <summary>Implementação sobre o mesmo IMemoryCache e a mesma chave física do CachingBehavior.</summary>
-public sealed class MemoryCacheInvalidator : ICacheInvalidator
+internal sealed class MemoryCacheInvalidator : ICacheInvalidator
 {
     private readonly IMemoryCache _cache;
 
@@ -17,7 +17,7 @@ public sealed class MemoryCacheInvalidator : ICacheInvalidator
 }
 
 /// <summary>Chave física de cache, única fonte da fórmula para o behavior e para a invalidação.</summary>
-public static class ChaveDeCache
+internal static class ChaveDeCache
 {
     public static string Global(Type tipoDaQuery, string cacheKey) => $"{tipoDaQuery.FullName}:{cacheKey}";
 }
