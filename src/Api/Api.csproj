@@ -7,8 +7,7 @@
   <ItemGroup>
     <!-- Controllers usam só Application (ISender + mensagens). Os projetos de Infrastructure são referenciados só para Program.cs registrar a composição. -->
     <ProjectReference Include="../Chamados.Application/Chamados.Application.csproj" />
-    <ProjectReference Include="../Chamados/Chamados/Chamados.csproj" />
-    <ProjectReference Include="../Catalogo/Catalogo/Catalogo.csproj" />
+    <ProjectReference Include="../Chamados.Infrastructure/Chamados.Infrastructure.csproj" />
   </ItemGroup>
 
   <ItemGroup>

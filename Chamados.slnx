@@ -3,12 +3,7 @@
     <Project Path="src/Api/Api.csproj" />
     <Project Path="src/Chamados.Application/Chamados.Application.csproj" />
     <Project Path="src/Chamados.Domain/Chamados.Domain.csproj" />
-  </Folder>
-  <Folder Name="/src/Catalogo/">
-    <Project Path="src/Catalogo/Catalogo/Catalogo.csproj" />
-  </Folder>
-  <Folder Name="/src/Chamados/">
-    <Project Path="src/Chamados/Chamados/Chamados.csproj" />
+    <Project Path="src/Chamados.Infrastructure/Chamados.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Api.IntegrationTests/Api.IntegrationTests.csproj" />

@@ -4,8 +4,7 @@ using Api.Infrastructure;
 using System.Text.Encodings.Web;
 using System.Text.Unicode;
 using Asp.Versioning;
-using Catalogo;
-using Chamados;
+using Chamados.Infrastructure;
 using Microsoft.AspNetCore.Authentication;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.Extensions.WebEncoders;
@@ -19,8 +18,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Composição raiz: Application (Mediator, rotas, validators, behaviors) e depois Infrastructure de cada contexto.
 builder.Services
     .AddApplication()
-    .AddChamadosModule(builder.Configuration)
-    .AddCatalogoModule(builder.Configuration);
+    .AddInfrastructure(builder.Configuration);
 
 // ICurrentUser: implementação real lendo HttpContext.User, registrada aqui (composição raiz),
 // nunca em SharedKernel/módulo (arquitetura/11-autenticacao-e-sessao.md, "Domain nunca depende
@@ -91,8 +89,8 @@ builder.Logging.AddSimpleConsole(options => options.IncludeScopes = true);
 // aceito como suficiente agora; revisar quando uma v2 existir de fato.
 builder.Services.AddOpenApi();
 
-// Health checks agregados: cada módulo já registrou a própria checagem dentro do próprio
-// Add{Modulo}Module (AddDbContextCheck<T>, arquitetura/06 "cada camada registra a checagem que
+// Health checks agregados: AddInfrastructure já registrou uma checagem por DbContext
+// (AddDbContextCheck<T>, arquitetura/06 "cada camada registra a checagem que
 // sabe fazer; a Api só agrega em /health"). Nenhuma chamada a AddHealthChecks() aqui além do
 // mapeamento do endpoint: a Api nunca conhece o que cada módulo verifica.
 var app = builder.Build();
