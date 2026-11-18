@@ -1,4 +1,4 @@
-# Api
+# Chamados.Api
 
 Projeto de borda do sistema de chamados. Ele cumpre três papéis no mesmo processo:
 
@@ -139,7 +139,7 @@ sequenceDiagram
 ## Testes
 
 ```bash
-dotnet test tests/Api.IntegrationTests
+dotnet test tests/Chamados.Api.IntegrationTests
 ```
 
 `ApiFactory` sobe a Api real com SQLite temporário, faz login por `/dev/login` e já configura o `X-XSRF-TOKEN`. `ApiFactoryDeProducao` sobe em Production para conferir cookies e a página de login sem personas. Os testes do BFF estão em `CsrfTests`, `SessaoTests`, `LoginLocalTests` e `CookieDeProducaoTests`.
