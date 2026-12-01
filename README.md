@@ -19,6 +19,14 @@ arquitetura
     README.md, coordenador-de-fluxo.md   — material de apoio, NÃO são agentes
 ```
 
+## Sistema implementado
+
+Além da referência, o repositório contém um sistema concreto de chamados (`src/`, `tests/`, `client/`). Ele **diverge** do monólito modular da referência: usa 4 camadas globais (`Chamados.Domain`, `Chamados.Application`, `Chamados.Infrastructure`, `Chamados.Api`) compartilhadas pelos contextos `Chamados` e `Catalogo`.
+
+- Topologia e camadas do sistema: `arquitetura-sistema.md`
+- Decisão e consequências da divergência: `docs/adr/ADR-camadas-globais.md`
+- Api, BFF e como rodar: `src/Chamados.Api/README.md`
+
 ## Como usar o pipeline
 
 Ponto de entrada: `arquitetura/agents/coordenador-de-fluxo.md`, que descreve a ordem completa das 8 etapas e por que a orquestração acontece na conversa principal, nunca de um subagente chamando outro diretamente.

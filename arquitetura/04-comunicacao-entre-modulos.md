@@ -216,6 +216,15 @@ internal sealed class AtualizarNomeDoUsuarioNaMatriculaHandler
 
 **Regra direta, restritiva:** uma consulta que acessa o schema de mais de um módulo diretamente só é aceitável como exceção pontual, e exige aprovação explícita em revisão de arquitetura antes de ser mesclada. Não é uma opção de mesmo nível que "`Query` do `Contracts`" ou "read model". Candidato razoável a pedir essa exceção: um relatório muito distante do modelo de escrita, de baixo volume, onde criar um read model dedicado ainda não se paga. Toda exceção aprovada deve ficar registrada (comentário no código apontando para a aprovação, ou ADR equivalente), para não virar precedente informal para a próxima consulta parecida.
 
+## Nota de aplicação
+
+**Divergido neste sistema: sem projeto `Contracts`.** Com a estrutura em 4 camadas globais (ver a Nota de aplicação de [`01-estrutura-de-projetos-monolito-modular.md`](01-estrutura-de-projetos-monolito-modular.md)), os contextos `Chamados` e `Catalogo` vivem nos mesmos assemblies. As regras deste documento continuam valendo, com duas adaptações:
+
+- O papel de `{Modulo}.Contracts` é feito pelos `Command`/`Query`/DTO públicos de `Chamados.Application.{Commands|Queries}.{Contexto}`. Um contexto lê o outro despachando essas mensagens via `ISender`, nunca injetando repositório, porta, entidade ou `DbContext` alheio.
+- A proibição deixa de ser garantida pelo compilador e passa a ser verificada por teste arquitetural por namespace (`tests/Chamados.ArchitectureTests/ContextosTests.cs`).
+
+Detalhes e riscos aceitos: [`../docs/adr/ADR-camadas-globais.md`](../docs/adr/ADR-camadas-globais.md).
+
 ## Veja também
 
 - [`01-estrutura-de-projetos-monolito-modular.md`](01-estrutura-de-projetos-monolito-modular.md): `Contracts` como superfície pública do módulo

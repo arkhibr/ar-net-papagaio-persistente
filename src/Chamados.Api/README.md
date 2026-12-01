@@ -17,7 +17,7 @@ Controllers/
   Auth/MeController.cs     GET /api/me
   Auth/UsuariosController  GET /api/v1/usuarios e /usuarios/nomes (diretório do BFF)
 Infrastructure/            HttpErrors (fábrica de ProblemDetails), ProblemResult,
-                           GlobalExceptionHandler, CompositeSender, HttpContextCurrentUser
+                           GlobalExceptionHandler, HttpContextCurrentUser, ResultExtensions
 Views/Auth/Login.cshtml    página /auth/login (view Razor do AuthController)
 Bff/
   BffDependencyInjection   cookie, antiforgery, Data Protection, rate limiting, forwarded headers
@@ -70,7 +70,7 @@ Roteiro completo por `curl`: `testes-manuais.md`. Contrato para o front: `contra
 
 | Seção | Chave | Padrão | Para quê |
 | --- | --- | --- | --- |
-| `Chamados`, `Catalogo`, `Bff` | `ConnectionString` | caminho do devcontainer | um SQLite por módulo, mais o do BFF |
+| `Chamados`, `Catalogo`, `Bff` | `ConnectionString` | caminho do devcontainer | um SQLite por contexto, mais o do BFF |
 | `Sessao` | `Duracao` | `08:00:00` | validade da sessão no servidor e do cookie |
 | `Sessao` | `RetencaoAposEncerramento` | `30.00:00:00` | quanto tempo uma sessão expirada ou revogada fica no banco |
 | `Sessao` | `IntervaloDoExpurgo` | `01:00:00` | intervalo do expurgo de sessões (`ExpurgoDeSessoesService`) |

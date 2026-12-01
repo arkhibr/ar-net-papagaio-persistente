@@ -44,6 +44,16 @@ Catálogo mínimo, do mais crítico ao menos:
 
 **Regra direta: o `Domain` nunca lê relógio, aleatoriedade ou qualquer outro estado ambiente por conta própria, e sim recebe como parâmetro explícito.** Quem resolve isso é a `Application`, através de `TimeProvider` injetado no handler (`TimeProvider.System` em produção, um provider fake nos testes de handler). O agregado nunca injeta `TimeProvider` nem qualquer outra dependência de infraestrutura: ele recebe o valor de tempo já resolvido (um `DateTimeOffset`, por exemplo) como parâmetro do método de negócio, passado pelo handler da Application depois de consultar o `TimeProvider`. O agregado continua sendo um POCO puro, testável passando qualquer valor literal, sem fake, sem mock, sem setup de DI.
 
+## Nota de aplicação
+
+**Divergido neste sistema: um projeto de teste por camada, não por módulo.** Com a estrutura em 4 camadas globais (ver a Nota de aplicação de [`01-estrutura-de-projetos-monolito-modular.md`](01-estrutura-de-projetos-monolito-modular.md)), os projetos de teste são `Chamados.Domain.UnitTests`, `Chamados.Application.UnitTests`, `Chamados.Api.IntegrationTests` e `Chamados.ArchitectureTests`, cada um com subpastas por contexto. No catálogo de fitness functions:
+
+- "Fronteira de módulo" vira fronteira entre contextos por namespace (`ContextosTests`).
+- "`internal` fora de `Contracts`" vira "handlers e validators continuam `internal`" (`MensagensTests`).
+- A direção de dependência é coberta por `CamadasTests`.
+
+As lacunas conhecidas estão em [`../docs/adr/ADR-camadas-globais.md`](../docs/adr/ADR-camadas-globais.md), seção "Salvaguardas pendentes".
+
 ## Veja também
 
 - [`01-estrutura-de-projetos-monolito-modular.md`](01-estrutura-de-projetos-monolito-modular.md): por que infraestrutura/Api podem ser únicos e `Domain`/`Application` são por módulo
